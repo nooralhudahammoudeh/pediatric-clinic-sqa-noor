@@ -1,0 +1,13 @@
+# Pediatric Clinic - Code Ownership
+
+# Default code reviewer
+* @alfareshaya05-stack
+
+# Application modules
+/admin/ @alfareshaya05-stack
+/doctor/ @alfareshaya05-stack
+/parent/ @alfareshaya05-stack
+
+# Database and configuration
+/database.sql @alfareshaya05-stack
+/includes/ @alfareshaya05-stack
